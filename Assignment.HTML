@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Styled Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        form {
+            width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        fieldset {
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #444;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .inline {
+            width: auto;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: #007BFF;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<h1>HTML Form Example</h1>
+
+<form>
+
+    <fieldset>
+        <legend>User Information</legend>
+
+        <label>Username:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Password:</label>
+        <input type="password">
+    </fieldset>
+
+    <fieldset>
+        <legend>Contact Information</legend>
+
+        <label>Phone:</label>
+        <input type="text">
+
+        <label>Message:</label>
+        <textarea rows="4"></textarea>
+    </fieldset>
+
+    <fieldset>
+        <legend>Subscription</legend>
+
+        <label>
+            <input type="checkbox" class="inline"> Subscribe to newsletter
+        </label>
+
+        <label>
+            <input type="checkbox" class="inline"> Receive offers
+        </label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Preferred Language</legend>
+
+        <select>
+            <option>English</option>
+            <option>Spanish</option>
+            <option>French</option>
+            <option>German</option>
+        </select>
+    </fieldset>
+
+    <fieldset>
+        <legend>Feedback</legend>
+
+        <label>Rate our service:</label>
+        <input type="range">
+    </fieldset>
+
+    <div class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </div>
+
+</form>
+
+</body>
+</html>
